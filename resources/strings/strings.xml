@@ -1,0 +1,12 @@
+<strings><string id="AppName">StaticLine</string><string id="Label0">Altitude</string><string id="Unit0">m</string>
+<string id="Label1">Down speed</string><string id="Unit1">m/s</string>
+<string id="Label2">Wrist peak</string><string id="Unit2">g</string>
+<string id="Label3">Phase</string><string id="Unit3">state</string>
+<string id="Label4">Heart rate</string><string id="Unit4">bpm</string>
+<string id="Label5">Pre HR mean</string><string id="Unit5">bpm</string>
+<string id="Label6">Pre HR peak</string><string id="Unit6">bpm</string>
+<string id="Label7">Descent mean</string><string id="Unit7">m/s</string>
+<string id="Label8">Landing wrist peak</string><string id="Unit8">g</string>
+<string id="Label9">Airborne estimate</string><string id="Unit9">s</string>
+<string id="Label10">Max down speed</string><string id="Unit10">m/s</string>
+<string id="Label11">Accelerometer samples</string><string id="Unit11">samples</string></strings>

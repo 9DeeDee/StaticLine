@@ -1,1 +1,2 @@
-# StaticLine
+# StaticLine v0.2
+Experimental Connect IQ activity recorder for fenix7x. Optional GPS (off by default, MENU toggles before recording), heart rate, altitude-derived descent estimates and wrist accelerometer peaks; saves FIT activity. START records, reviews and saves; BACK discards review. GPS may include aircraft travel. Use only for authorized non-sensitive recreational activities. Never use for navigation, injury assessment or safety decisions. The phase classifier can mistake aircraft descent for a jump. Hardware validation and Strava import remain pending.

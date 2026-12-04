@@ -1,0 +1,12 @@
+<fitContributions><fitField id="0" sortOrder="0" precision="1" dataLabel="@Strings.Label0" unitLabel="@Strings.Unit0" displayInChart="true" displayInActivitySummary="false" displayInActivityLaps="false" chartTitle="@Strings.Label0" fillColor="71D8BE" />
+<fitField id="1" sortOrder="1" precision="1" dataLabel="@Strings.Label1" unitLabel="@Strings.Unit1" displayInChart="true" displayInActivitySummary="false" displayInActivityLaps="false" chartTitle="@Strings.Label1" fillColor="71D8BE" />
+<fitField id="2" sortOrder="2" precision="1" dataLabel="@Strings.Label2" unitLabel="@Strings.Unit2" displayInChart="true" displayInActivitySummary="false" displayInActivityLaps="false" chartTitle="@Strings.Label2" fillColor="71D8BE" />
+<fitField id="3" sortOrder="3" precision="1" dataLabel="@Strings.Label3" unitLabel="@Strings.Unit3" displayInChart="true" displayInActivitySummary="false" displayInActivityLaps="false" chartTitle="@Strings.Label3" fillColor="71D8BE" />
+<fitField id="4" sortOrder="4" precision="1" dataLabel="@Strings.Label4" unitLabel="@Strings.Unit4" displayInChart="true" displayInActivitySummary="false" displayInActivityLaps="false" chartTitle="@Strings.Label4" fillColor="71D8BE" />
+<fitField id="5" sortOrder="5" precision="1" dataLabel="@Strings.Label5" unitLabel="@Strings.Unit5" displayInChart="false" displayInActivitySummary="true" displayInActivityLaps="false" />
+<fitField id="6" sortOrder="6" precision="1" dataLabel="@Strings.Label6" unitLabel="@Strings.Unit6" displayInChart="false" displayInActivitySummary="true" displayInActivityLaps="false" />
+<fitField id="7" sortOrder="7" precision="1" dataLabel="@Strings.Label7" unitLabel="@Strings.Unit7" displayInChart="false" displayInActivitySummary="true" displayInActivityLaps="false" />
+<fitField id="8" sortOrder="8" precision="1" dataLabel="@Strings.Label8" unitLabel="@Strings.Unit8" displayInChart="false" displayInActivitySummary="true" displayInActivityLaps="false" />
+<fitField id="9" sortOrder="9" precision="1" dataLabel="@Strings.Label9" unitLabel="@Strings.Unit9" displayInChart="false" displayInActivitySummary="true" displayInActivityLaps="false" />
+<fitField id="10" sortOrder="10" precision="1" dataLabel="@Strings.Label10" unitLabel="@Strings.Unit10" displayInChart="false" displayInActivitySummary="true" displayInActivityLaps="false" />
+<fitField id="11" sortOrder="11" precision="1" dataLabel="@Strings.Label11" unitLabel="@Strings.Unit11" displayInChart="false" displayInActivitySummary="true" displayInActivityLaps="false" /></fitContributions>
