@@ -18,7 +18,7 @@ class StaticLineView extends WatchUi.View {
         if (gpsFix) { return "GPS: FIX"; }
         return "GPS: SEARCHING";
     }
-    function onPosition(info) {
+    function onPosition(info as Position.Info) as Void {
         if (!gpsOn) { return; }
         gpsFix=(info.position!=null && (info.accuracy==Position.QUALITY_GOOD || info.accuracy==Position.QUALITY_USABLE));
         WatchUi.requestUpdate();
@@ -74,13 +74,13 @@ class StaticLineView extends WatchUi.View {
         timer=new Timer.Timer(); timer.start(method(:onTick),1000,true); WatchUi.requestUpdate();
     }
     function put(i,value) { if(value!=null && fields.size()>i) { fields[i].setData(value.toFloat()); } }
-    function onTick() {
+    function onTick() as Void {
         if (mode!=1) { return; }
         var s=Sensor.getInfo(); model.tick(elapsed(),s.altitude,s.heartRate);
         put(0,model.alt); put(1,model.speed); put(2,model.batchG); put(3,model.phase); put(4,model.hr);
         model.batchG=null; WatchUi.requestUpdate();
     }
-    function onAccel(data) {
+    function onAccel(data as Sensor.SensorData) as Void {
         if (mode!=1 || data.accelerometerData==null) { return; }
         var a=data.accelerometerData;
         if(a.x!=null && a.y!=null && a.z!=null) { model.acceleration(elapsed(),a.x,a.y,a.z); }
